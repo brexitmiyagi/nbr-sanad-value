@@ -1,0 +1,4 @@
+PTEN EV change -15.0 %
+HP EV change -7.9 %
+PDS EV change -6.9 %
+average -9.9 % -> multiple 3.96 -> parent 52.9 $/share

@@ -1,0 +1,19 @@
+2023-03-31 cash change -1.6 predicted -3.8 gap 2.2
+2023-06-30 cash change -30.2 predicted -31.0 gap 0.8
+2023-09-30 cash change 3.4 predicted 20.8 gap -17.4
+2023-12-31 cash change 6.8 predicted 17.3 gap -10.5
+2024-03-31 cash change -27.3 predicted -12.6 gap -14.7
+2024-06-30 cash change 44.4 predicted 42.8 gap 1.6
+2024-09-30 cash change 21.0 predicted 32.2 gap -11.2
+2024-12-31 cash change -89.9 predicted -79.2 gap -10.7
+2025-03-31 cash change -2.3 predicted 11.3 gap -13.6
+2025-06-30 cash change 19.8 predicted 19.1 gap 0.7
+2025-09-30 cash change -30.3 predicted -11.9 gap -18.4
+2025-12-31 cash change -36.8 predicted -18.3 gap -18.5
+2026-03-31 cash change -43.7 predicted -58.0 gap 14.4
+2026-06-30 cash change 38.4 predicted 43.1 gap -4.7
+2026-09-30 cash change 6.0 predicted 5.8 gap 0.2
+average gap, $m a quarter: -6.7 | average absolute gap: 9.3 | quarters: 15
+accrual on Aramco redeemable interest, FY2025 $m: 29.1
+accrual on Aramco redeemable interest, last four quarters $m: 27.6
+receivables 2Q26 -> 3Q26, $m: 112.4 -> 191.5

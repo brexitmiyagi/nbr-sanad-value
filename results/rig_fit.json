@@ -1,0 +1,10 @@
+{
+ "slope_rigs_per_usd": 0.377,
+ "intercept": 37.8,
+ "r_squared": 0.6,
+ "std_error_rigs": 3.1,
+ "strip_2027_avg": 74.81,
+ "rigs_at_strip": 66.1,
+ "rigs_at_strip_without_war_quarters": 66.0,
+ "q4_2026_guide_above_line": 4.3
+}

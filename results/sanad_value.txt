@@ -1,0 +1,92 @@
+{
+ "sanad_fcf": {
+  "2027": -83.4,
+  "2028": 195.9,
+  "2029": 279.6,
+  "2030": 182.8
+ },
+ "crossover_year_grid": {
+  "capex27=300, ebitda=8": 2028,
+  "capex27=300, ebitda=10": 2028,
+  "capex27=300, ebitda=12": 2028,
+  "capex27=330, ebitda=8": 2028,
+  "capex27=330, ebitda=10": 2028,
+  "capex27=330, ebitda=12": 2028,
+  "capex27=400, ebitda=8": 2028,
+  "capex27=400, ebitda=10": 2028,
+  "capex27=400, ebitda=12": 2028
+ },
+ "sanad_ebitda_2027": 317.2,
+ "peer_half_at_7x": 79.1,
+ "rate_that_matches_7x_pct": 8.5,
+ "forced_sale_at_fair_value_less_20pct": 63.2,
+ "bridge": {
+  "15%": [
+   [
+    "Discount rate",
+    43.2
+   ],
+   [
+    "Renewals at 75% of contract rate",
+    37.3
+   ],
+   [
+    "Payouts wait to 2030 or 2034",
+    31.4
+   ],
+   [
+    "Tax on the way out (weighted)",
+    26.0
+   ],
+   [
+    "15% chance of no payout",
+    22.1
+   ]
+  ],
+  "12%": [
+   [
+    "Discount rate",
+    54.8
+   ],
+   [
+    "Renewals at 75% of contract rate",
+    46.5
+   ],
+   [
+    "Payouts wait to 2030 or 2034",
+    43.7
+   ],
+   [
+    "Tax on the way out (weighted)",
+    36.2
+   ],
+   [
+    "15% chance of no payout",
+    30.8
+   ]
+  ]
+ },
+ "keep_per_dollar_weighted": 0.829,
+ "tax_clean_vs_interest_route_per_share": 10.7,
+ "lease_per_1m_per_rig_per_share_at_4x": 7.4,
+ "newbuild_irr_pct": {
+  "$10m, renew 100%, 25 yrs": 13.3,
+  "$10m, renew 100%, dropped after yr 10": 6.5,
+  "$10m, renew 75%, 25 yrs": 11.2,
+  "$10m, renew 75%, dropped after yr 10": 4.4,
+  "$10m, renew 60%, 25 yrs": 9.6,
+  "$10m, renew 60%, dropped after yr 10": 2.9,
+  "$12m, renew 100%, 25 yrs": 16.6,
+  "$12m, renew 100%, dropped after yr 10": 11.0,
+  "$12m, renew 75%, 25 yrs": 14.5,
+  "$12m, renew 75%, dropped after yr 10": 9.0,
+  "$12m, renew 60%, 25 yrs": 13.0,
+  "$12m, renew 60%, dropped after yr 10": 7.6,
+  "$13m, renew 100%, 25 yrs": 18.2,
+  "$13m, renew 100%, dropped after yr 10": 13.1,
+  "$13m, renew 75%, 25 yrs": 16.2,
+  "$13m, renew 75%, dropped after yr 10": 11.2,
+  "$13m, renew 60%, 25 yrs": 14.7,
+  "$13m, renew 60%, dropped after yr 10": 9.9
+ }
+}

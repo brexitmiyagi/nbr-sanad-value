@@ -1,0 +1,78 @@
+{
+ "quarters": [
+  {
+   "q": "1Q27",
+   "rigs": 74.3,
+   "margin": 14600,
+   "us_drilling": 104,
+   "drilling_solutions": 46,
+   "sanad": 79,
+   "total": 244.1,
+   "parent": 164.8
+  },
+  {
+   "q": "2Q27",
+   "rigs": 69.5,
+   "margin": 14400,
+   "us_drilling": 98,
+   "drilling_solutions": 44,
+   "sanad": 79,
+   "total": 236.2,
+   "parent": 156.9
+  },
+  {
+   "q": "3Q27",
+   "rigs": 68.7,
+   "margin": 14200,
+   "us_drilling": 96,
+   "drilling_solutions": 44,
+   "sanad": 79,
+   "total": 234.6,
+   "parent": 155.3
+  },
+  {
+   "q": "4Q27",
+   "rigs": 67.7,
+   "margin": 14000,
+   "us_drilling": 94,
+   "drilling_solutions": 44,
+   "sanad": 79,
+   "total": 231.7,
+   "parent": 152.4
+  }
+ ],
+ "fy27_total": 947,
+ "fy27_parent": 629,
+ "fy26_check": 930,
+ "vs_consensus_1100_pct": -13.9,
+ "vs_my_prior_1010_pct": -6.3,
+ "policy_multiple": 4.01,
+ "parent_per_share": 56.2,
+ "implied_sanad": 14.6,
+ "target_15": 78.3,
+ "target_12": 87.0,
+ "upside_midpoint_pct": 16.7,
+ "target_table_15pct": {
+  "3.6x": {
+   "$60": 55,
+   "$70": 59,
+   "$80": 63
+  },
+  "4.0x": {
+   "$60": 71,
+   "$70": 75,
+   "$80": 80
+  },
+  "4.4x": {
+   "$60": 86,
+   "$70": 92,
+   "$80": 97
+  }
+ },
+ "parent_ebitda_per_1usd_oil": 1.8,
+ "per_share_per_1usd_oil": 0.48,
+ "per_share_per_50m_ebitda": 13.2,
+ "midpoint_with_50m_more": 95.8,
+ "per_share_per_0p4x": 16.6,
+ "per_share_per_std_error": 4.2
+}

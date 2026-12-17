@@ -1,0 +1,11 @@
+{
+ "parent_capex_2026": 371,
+ "parent_ebitda_2027": 629.4,
+ "parent_fcf_2027": {
+  "base": 77,
+  "good": 139,
+  "bad": 25
+ },
+ "sanad_fcf_2027": -83.4,
+ "group_fcf_2027": -6
+}
